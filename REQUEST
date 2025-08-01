@@ -1,0 +1,6 @@
+cd school-doc-request-app
+git init
+git add .
+git commit -m "Initial commit"
+gh repo create school-doc-request-app --public --source=. --remote=origin
+git push -u origin main
